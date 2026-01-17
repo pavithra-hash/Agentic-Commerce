@@ -26,3 +26,4 @@ Shopping online can be confusing with multiple products, unclear warranty info, 
 1. Clone this repository:
 ```bash
 git clone https://github.com/Pavithra-hash/Agentic-Commerce.git
+![UI Screenshot](screenshot.png)
