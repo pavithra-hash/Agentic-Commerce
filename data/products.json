@@ -1,0 +1,23 @@
+[
+  {
+    "name": "EcoSmart Water Bottle",
+    "price": 799,
+    "warranty_text": "This product comes with a 1 year manufacturer warranty covering manufacturing defects.",
+    "return_policy_text": "Returns accepted within 10 days of delivery. Product must be unused.",
+    "shipping_text": "Delivered within 5 to 7 business days."
+  },
+  {
+    "name": "SteelPro Insulated Bottle",
+    "price": 999,
+    "warranty_text": "Includes a 2 year warranty. Warranty does not cover physical damage.",
+    "return_policy_text": "Easy 30 day return policy available.",
+    "shipping_text": "Fast delivery within 3 to 4 days."
+  },
+  {
+    "name": "Basic Plastic Bottle",
+    "price": 399,
+    "warranty_text": "No warranty is provided for this product.",
+    "return_policy_text": "Non-returnable item.",
+    "shipping_text": "Delivered in 6 to 8 days."
+  }
+]
